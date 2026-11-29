@@ -142,6 +142,81 @@
   .month-chip{display:inline-block;background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:.8rem;font-weight:600;margin:3px}
   .month-chip.active{background:var(--trail);color:#fff;border-color:var(--trail)}
 
+  /* ---------- Wellness app feature (pillar 2) ---------- */
+  .wl{position:relative;z-index:1;background:var(--wellness);margin:0 0 72px;padding:72px 24px 40px}
+  .wl-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+  .wl h2{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:800;margin-bottom:12px}
+  .wl h2 span{color:var(--trail)}
+  .wl .pill-tag.live{background:var(--white)}
+  .wl-lede{font-size:1.08rem;color:#3d4f49;max-width:46ch;margin-bottom:22px}
+  .wl-steps{list-style:none;counter-reset:s;margin:0 0 26px;display:grid;gap:14px}
+  .wl-steps li{counter-increment:s;position:relative;padding-left:44px;font-size:.96rem;color:#3d4f49;max-width:52ch}
+  .wl-steps li b{color:var(--ink);font-weight:600}
+  .wl-steps li::before{content:counter(s);position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;background:var(--white);border:2px solid var(--trail);color:var(--trail-deep);font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center}
+  .wl-join{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px;max-width:480px;box-shadow:0 14px 40px -26px rgba(28,43,39,.35)}
+  .wl-join-label{display:block;font-weight:600;margin-bottom:10px}
+  .wl-join-row{display:flex;gap:10px;flex-wrap:wrap}
+  .wl-join-row input{flex:1;min-width:200px;padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);font:inherit;font-size:1rem;background:var(--mist)}
+  .wl-join-row input:focus{outline:2px solid var(--trail);outline-offset:2px;border-color:var(--trail)}
+  .wl-micro{font-size:.82rem;color:#5a6b65;margin-top:10px}
+  .wl-thanks{font-weight:600;color:var(--trail-deep)}
+
+  .wl-device{display:flex;flex-direction:column;align-items:center}
+  .phone{width:min(300px,82vw);aspect-ratio:9/18.5;background:var(--ink);border-radius:42px;padding:12px;box-shadow:0 40px 70px -34px rgba(28,43,39,.6),inset 0 0 0 2px #33463f}
+  .phone-screen{height:100%;border-radius:32px;background:var(--white);display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:none}
+  .phone-screen::-webkit-scrollbar{display:none}
+  .phone-screen:focus-visible{outline:2.5px solid var(--waymark);outline-offset:3px}
+  .scr{flex:0 0 100%;scroll-snap-align:start;padding:30px 20px 20px;display:flex;flex-direction:column;gap:10px;font-size:.86rem}
+  .scr h4{font-family:'Bricolage Grotesque',sans-serif;font-size:1.35rem;font-weight:800;line-height:1.1}
+  .scr-top{display:flex;justify-content:space-between;font-size:.74rem;font-weight:600;color:#5a6b65}
+  .scr-sub{color:#3d4f49;font-size:.84rem}
+  .scr-fine{color:#5a6b65;font-size:.74rem;margin-top:auto}
+  .scr-meter{height:8px;border-radius:9px;background:var(--wellness);overflow:hidden}
+  .scr-meter i{display:block;height:100%;background:var(--trail);border-radius:9px}
+  .scr-list{list-style:none;display:grid;gap:7px;margin-top:4px}
+  .scr-list li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 11px 9px 34px;border:1px solid var(--line);border-radius:11px;position:relative;font-size:.8rem;line-height:1.25}
+  .scr-list li::before{content:"";position:absolute;left:11px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;border:2px solid var(--trail)}
+  .scr-list li.done{background:var(--mist);color:#5a6b65}
+  .scr-list li.done span{text-decoration:line-through}
+  .scr-list li.done::before{background:var(--trail)}
+  .scr-list em{font-style:normal;font-weight:600;white-space:nowrap;color:var(--trail-deep)}
+  .scr-art{background:var(--wellness);border-radius:14px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+  .scr-art svg{width:80%;height:auto}
+  .scr-timer{display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:#fff;border-radius:14px;padding:12px 14px}
+  .scr-timer b{font-family:'Bricolage Grotesque',sans-serif;font-size:1.6rem}
+  .scr-btn{background:var(--waymark);color:var(--ink);border-radius:999px;padding:7px 16px;font-weight:700;font-size:.82rem}
+  .scr-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+  .scr-grid i{aspect-ratio:1;border-radius:6px;background:var(--mist);border:1px solid var(--line)}
+  .scr-grid i.on{background:var(--trail);border-color:var(--trail)}
+  .scr-grid i.today{border:2px solid var(--waymark)}
+  .scr-photos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .scr-photos span{aspect-ratio:3/4;border-radius:12px;background:linear-gradient(160deg,var(--wellness),#bcd9c9);display:flex;align-items:flex-end;padding:8px;font-size:.72rem;font-weight:600;color:var(--trail-deep)}
+  .wl-tabs{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap;justify-content:center}
+  .wl-tab{font:inherit;font-size:.88rem;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--trail);background:transparent;color:var(--trail-deep);cursor:pointer}
+  .wl-tab.on{background:var(--trail);color:#fff}
+  .wl-sample{font-size:.78rem;color:#5a6b65;margin-top:10px}
+
+  .wl-more{margin-top:56px;align-items:stretch}
+  .wl-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .wl-facts div{background:var(--white);border-radius:var(--radius);padding:18px 18px 16px;border:1px solid var(--line)}
+  .wl-facts b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.25rem;font-weight:800;margin-bottom:4px}
+  .wl-facts span{font-size:.88rem;color:#3d4f49;display:block;line-height:1.4}
+  .wl-also{background:var(--ink);color:var(--mist);border-radius:var(--radius);padding:26px 26px 24px}
+  .wl-also-k{font-size:.82rem;font-weight:600;color:var(--waymark);margin-bottom:6px}
+  .wl-also h3{font-size:1.35rem;font-weight:700;margin-bottom:8px}
+  .wl-also p{opacity:.88;font-size:.94rem;margin-bottom:16px;max-width:48ch}
+  .wl-also .btn.ghost{color:#fff;border-color:var(--waymark)}
+  .wl-also .btn.ghost:hover{background:rgba(232,185,74,.16)}
+  .text-more{color:#dbe7e1;font-weight:600;font-size:.92rem;align-self:center}
+  .wl-note{max-width:var(--max);margin:28px auto 0;font-size:.8rem;color:#4c5e58}
+  @media(max-width:860px){
+    .wl{padding:56px 20px 32px}
+    .wl-inner{grid-template-columns:1fr;gap:34px}
+    .wl-device{order:-1}
+    .wl-more{margin-top:36px}
+  }
+  @media(max-width:420px){.wl-facts{grid-template-columns:1fr}}
+
   /* ---------- Cross-sell (homeowner) ---------- */
   .crosssell{
     max-width:var(--max);margin:20px auto 80px;padding:0 24px;
@@ -262,32 +337,100 @@
     </div>
   </div>
 
-  <!-- PILLAR 2: WELLNESS -->
-  <div class="pillar" id="wellness">
-    <div class="pillar-copy">
-      <div class="waymark">2</div>
-      <h2>ClearPath <span>Wellness</span> <span class="pill-tag live">Live now</span></h2>
-      <p>Train your decisions, movement, and follow-through with The Gentleman Strategist: a practical beginner program combining chess, non-contact boxing fundamentals, and one daily discipline promise.</p>
-      <ul>
-        <li>Free 5-Day Discipline Challenge with printable scorecard</li>
-        <li>30-Day Gentleman Strategist Playbook — planned launch price $29</li>
-        <li>Legality-checked chess exercises and answer guidance</li>
-        <li>Solo boxing lessons held to qualified-review and safety gates</li>
-      </ul>
-      <div class="hero-ctas">
-        <a class="btn" href="/gentleman-strategist/?utm_source=clearpath&utm_medium=wellness&utm_campaign=gs_free_challenge">Start the free challenge</a>
-        <a class="btn ghost" href="/gentleman-strategist/#playbook?utm_source=clearpath&utm_medium=wellness&utm_campaign=gs_playbook_waitlist">See the 30-day system</a>
+  <!-- PILLAR 2: WELLNESS — ClearPath Wellness app (redesign, Nov 2026) -->
+  <div class="wl" id="wellness">
+    <div class="wl-inner">
+      <div class="wl-copy">
+        <div class="waymark">2</div>
+        <h2>ClearPath <span>Wellness</span> <span class="pill-tag live">New app</span></h2>
+        <p class="wl-lede">Low-impact strength and flow on your phone. Tai chi, qigong and band stretching in a short daily list built around your goals and your body.</p>
+        <ol class="wl-steps">
+          <li><b>Pick your goals and your time.</b> Feel looser, better posture, more balance, more energy, recover from desk days. 10, 20 or 30 minutes.</li>
+          <li><b>Tell it what to go easy on.</b> Flag knees, back or shoulders and the moves that load them are left out.</li>
+          <li><b>Follow today's list.</b> Every move has a how-to and a timer. Say how it felt and tomorrow adjusts.</li>
+          <li><b>Watch it add up.</b> A streak, a 28-day grid and progress photos that stay on your phone.</li>
+        </ol>
+        <form class="wl-join" name="clearpath-wellness-early-access" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="clearpath-wellness-early-access"><input type="hidden" name="source" value="homepage-wellness"><p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
+          <label class="wl-join-label" for="wl-email">Get early access to the app</label>
+          <div class="wl-join-row">
+            <input id="wl-email" type="email" name="email" placeholder="you@email.com" required autocomplete="email">
+            <button class="btn" type="submit" data-track="wellness_app_early_access">Get early access</button>
+          </div>
+          <p class="wl-micro">Free while in early access. No app store needed: it opens in your browser and adds to your home screen.</p>
+        </form>
+        <!-- APP LINK: on Bayo's yes, add next to the form:
+             <a class="btn ghost" href="https://clearpath-wellness-8szi.netlify.app/?utm_source=clearpath&utm_medium=wellness&utm_campaign=wellness_app" rel="noopener" data-track="wellness_app_open">Try the early version</a> -->
+      </div>
+
+      <div class="wl-device">
+        <div class="phone" aria-label="Sample screens from the ClearPath Wellness app">
+          <div class="phone-screen" id="wl-screens" tabindex="0">
+            <section class="scr" aria-label="Today's list">
+              <p class="scr-top"><span>Tuesday</span><span>20 min</span></p>
+              <h4>Today's moves</h4>
+              <div class="scr-meter"><i style="width:34%"></i></div>
+              <p class="scr-sub">2 of 6 done · 4-day streak</p>
+              <ul class="scr-list">
+                <li class="done"><span>Standing qigong breath</span><em>2 min</em></li>
+                <li class="done"><span>Tai chi weight shift</span><em>3 min</em></li>
+                <li><span>Cloud hands</span><em>4 min</em></li>
+                <li><span>Band chest opener</span><em>2 min</em></li>
+                <li><span>Slow squat to stand</span><em>3 min</em></li>
+                <li><span>Closing stance and breath</span><em>1 min</em></li>
+              </ul>
+            </section>
+            <section class="scr" aria-label="A move with its timer">
+              <p class="scr-top"><span>Move 3 of 6</span><span>All levels</span></p>
+              <h4>Cloud hands</h4>
+              <div class="scr-art" aria-hidden="true">
+                <svg viewBox="0 0 160 120"><ellipse cx="80" cy="112" rx="46" ry="5" fill="#1C2B27" opacity=".12"/><circle cx="80" cy="26" r="10" fill="#2F7D5E"/><path d="M80 37 L80 74 M80 74 L66 108 M80 74 L94 108" stroke="#2F7D5E" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M80 46 C 64 50, 50 44, 42 34 M80 50 C 96 58, 110 60, 120 56" stroke="#2F7D5E" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M30 30 C 45 12, 115 12, 132 34" stroke="#E8B94A" stroke-width="2.5" stroke-dasharray="5 6" fill="none"/></svg>
+              </div>
+              <p class="scr-sub">Rotates the trunk and coordinates arms and legs.</p>
+              <div class="scr-timer"><b>4:00</b><span class="scr-btn">Start</span></div>
+              <p class="scr-fine">How did it feel? Too easy · About right · Too much</p>
+            </section>
+            <section class="scr" aria-label="Progress">
+              <p class="scr-top"><span>Progress</span><span>28 days</span></p>
+              <h4>This week: 5 of 7</h4>
+              <div class="scr-grid" aria-hidden="true">
+                <i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i>
+                <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i>
+                <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i>
+                <i class="on"></i><i class="on"></i><i class="today"></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="scr-photos"><span>First photo</span><span>Latest</span></div>
+              <p class="scr-fine">Photos are saved only on your phone.</p>
+            </section>
+          </div>
+        </div>
+        <div class="wl-tabs" role="group" aria-label="App screens">
+          <button type="button" class="wl-tab on" data-i="0">Today</button>
+          <button type="button" class="wl-tab" data-i="1">A move</button>
+          <button type="button" class="wl-tab" data-i="2">Progress</button>
+        </div>
+        <p class="wl-sample">Sample screens from the app.</p>
       </div>
     </div>
-    <div class="pillar-card" aria-label="The Gentleman Strategist five-day challenge">
-      <h3>Your first five moves</h3>
-      <div class="mini-row"><span>Day 1</span><span class="amount">Stance</span></div>
-      <div class="mini-row"><span>Day 2</span><span class="amount">Distance</span></div>
-      <div class="mini-row"><span>Day 3</span><span class="amount">The jab</span></div>
-      <div class="mini-row"><span>Day 4</span><span class="amount">Defense</span></div>
-      <div class="mini-row"><span>Day 5</span><span class="amount">Composure</span></div>
-      <div class="mini-total"><span>Cost to begin</span><span>Free</span></div>
+
+    <div class="wl-inner wl-more">
+      <div class="wl-facts">
+        <div><b>12 moves</b><span>Qigong breath, tai chi, band stretches, gentle mobility</span></div>
+        <div><b>10 to 30 min</b><span>A list sized to the time you have today</span></div>
+        <div><b>Works offline</b><span>Add it to your home screen like an app</span></div>
+        <div><b>Video coach</b><span>Coming soon</span></div>
+      </div>
+      <div class="wl-also">
+        <p class="wl-also-k">Also in Wellness</p>
+        <h3>The Gentleman Strategist</h3>
+        <p>Chess, non-contact boxing fundamentals and one daily discipline promise. Start with the free 5-Day Discipline Challenge. The 30-Day Playbook has a planned launch price of $29.</p>
+        <div class="hero-ctas">
+          <a class="btn ghost" href="/gentleman-strategist/?utm_source=clearpath&utm_medium=wellness&utm_campaign=gs_free_challenge">Start the free challenge</a>
+          <a class="text-more" href="/gentleman-strategist/#playbook?utm_source=clearpath&utm_medium=wellness&utm_campaign=gs_playbook_waitlist">See the 30-day system</a>
+        </div>
+      </div>
     </div>
+    <p class="wl-note">Gentle movement for general fitness, not medical advice. If you have an injury, a health condition or pain, check with your doctor or physical therapist before you start, and stop any move that hurts.</p>
   </div>
 
   <!-- PILLAR 3: TIME -->
@@ -368,7 +511,7 @@
     <div class="foot-links">
       <a href="/streamrotator/">StreamRotator</a>
       <a href="https://tos-trader.vercel.app?utm_source=clearpath&utm_medium=footer&utm_campaign=tradedeck" rel="noopener">TradeDeck</a>
-      <a href="#wellness">Wellness</a>
+      <a href="#wellness">Wellness app</a>
       <a href="#plus">Plus</a>
       <a href="/privacy/">Privacy</a>
       <a href="/terms/">Terms</a>
@@ -378,6 +521,7 @@
 </footer>
 
 <script>window.dataLayer=window.dataLayer||[];document.querySelectorAll("[data-track]").forEach(function(el){el.addEventListener("click",function(){window.dataLayer.push({event:el.dataset.track,path:location.pathname})})});document.querySelectorAll("form[data-netlify]").forEach(function(form){form.addEventListener("submit",function(){window.dataLayer.push({event:"lead_submit_attempt",form_name:form.getAttribute("name")})})});</script>
+<script>{const s=document.getElementById("wl-screens"),t=[].slice.call(document.querySelectorAll(".wl-tab"));if(s&&t.length){const go=function(i){s.scrollTo({left:s.clientWidth*i,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})};t.forEach(function(b){b.addEventListener("click",function(){go(+b.dataset.i)})});let r;s.addEventListener("scroll",function(){cancelAnimationFrame(r);r=requestAnimationFrame(function(){const i=Math.round(s.scrollLeft/s.clientWidth);t.forEach(function(b,j){b.classList.toggle("on",j===i)})})});s.addEventListener("keydown",function(e){const i=Math.round(s.scrollLeft/s.clientWidth);if(e.key==="ArrowRight"){e.preventDefault();go(Math.min(2,i+1))}if(e.key==="ArrowLeft"){e.preventDefault();go(Math.max(0,i-1))}})}}</script>
 </body>
 </html>
 
